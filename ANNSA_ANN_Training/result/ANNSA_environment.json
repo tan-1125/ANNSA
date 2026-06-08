@@ -1,0 +1,11 @@
+{
+  "torch": "2.8.0+cu126",
+  "numpy": "2.0.1",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.9.4",
+  "joblib": "1.5.3",
+  "cuda_available": true,
+  "cuda_version": "12.6",
+  "cuda_device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

@@ -1,0 +1,30 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境和本地依赖
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter / IDE / 系统临时文件
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 运行时临时文件和日志
+*.tmp
+*.temp
+*.bak
+*.lock
+*.log
+
+# AEDT 自动生成的临时目录
+*.aedt.lock
+*.aedtresults/
+

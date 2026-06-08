@@ -1,0 +1,5 @@
+case_id,target_f0_GHz,L1,L2,dY,Wp,source,note
+base_antenna2,10.0,19.0,2.43,9.05,20.8,project_base,Original Project1/current Antenna2 geometry
+sa_discrete_9GHz,9.0,11.029514434028005,4.635069301625466,1.3502338140489247,20.8,HybridANNSA_discrete,ANN+SA optimized with free discrete Wp
+sa_discrete_10GHz,10.0,13.487535880022415,0.9918378406056616,6.95834028626149,23.4,HybridANNSA_discrete,ANN+SA optimized with free discrete Wp
+sa_discrete_11GHz,11.0,13.330114371082594,0.5,6.861670663363432,18.2,HybridANNSA_discrete,ANN+SA optimized with free discrete Wp

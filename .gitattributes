@@ -1,0 +1,15 @@
+# 文本文件统一使用 LF，方便跨平台协作。
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+
+# 二进制结果和图片不要做文本差异。
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pt binary
+*.joblib binary
+*.aedt binary
+

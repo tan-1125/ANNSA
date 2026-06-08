@@ -1,0 +1,4 @@
+﻿target_f0_GHz,best_cost,L1,L2,Y,Wp,f1_GHz,f2_GHz,center_GHz,relative_bandwidth,model_used,trace_csv
+9.0,0.017894736842105265,8.714143546751966,0.5,1.0,18.2,8.5,9.5,9.0,0.1111111111111111,ANN_1,C:\Users\tanyufeng\OneDrive - stu.neu.edu.cn\桌面\天线优化算法设计\HybridANNSA_Optimization\result\traces\trace_f0_9GHz.csv
+10.0,0.019603960396039607,9.8900493338083,2.7953504384319126,1.0,20.8,9.9,10.1,10.0,0.019999999999999928,ANN_2,C:\Users\tanyufeng\OneDrive - stu.neu.edu.cn\桌面\天线优化算法设计\HybridANNSA_Optimization\result\traces\trace_f0_10GHz.csv
+11.0,0.019285714285714288,10.067303277399192,3.287628362669493,1.6265209122105253,23.4,10.8,11.2,11.0,0.03636363636363624,ANN_3,C:\Users\tanyufeng\OneDrive - stu.neu.edu.cn\桌面\天线优化算法设计\HybridANNSA_Optimization\result\traces\trace_f0_11GHz.csv
